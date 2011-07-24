@@ -7,4 +7,4 @@ The first thing you must do is create your pages.  These are simple ruby classes
       include PageObject
     end
 
-
+By including the `PageObject` Module you have added a lot of power to your page.
