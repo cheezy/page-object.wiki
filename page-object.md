@@ -2,14 +2,12 @@ page-object is a simple gem that assists in creating flexible page objects for t
 
 For the impatient you can read [[Get me started right now!]]
 
-<h2>Features</h2>
+##Features
 
 Here are a few of the features on this gem:
 
-<ul>
-<li>Support for both watir-webdriver and selenium-webdriver</li>
-<li>Clean way of interacting with page elements</li>
-<li>An easy way of creating and using page objects</li>
-<li>Robust way of dealing with ajax calls</li>
-<li>A clean way of handling javascript popups</li>
-</ul>
+* Support for both watir-webdriver and selenium-webdriver
+* Clean way of interacting with page elements
+* An easy way of creating and using page objects
+* Robust way of dealing with ajax calls
+* A clean way of handling javascript popups
