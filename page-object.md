@@ -16,4 +16,5 @@ Here are a few of the features on this gem:
 ##Other documentation
 
 You can read the RDoc documentation [here](http://rubydoc.info/github/cheezy/page-object/master/frames).
+
 The ChangeLog that has the gem's history is [here](https://raw.github.com/cheezy/page-object/master/ChangeLog).
