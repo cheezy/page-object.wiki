@@ -12,3 +12,8 @@ Here are a few of the features on this gem:
 * An easy way of creating and using page objects
 * Robust way of dealing with ajax calls
 * A clean way of handling javascript popups
+
+##Other documentation
+
+You can read the RDoc documentation [here](http://rubydoc.info/github/cheezy/page-object/master/frames).
+The ChangeLog that has the gem's history is [here](https://raw.github.com/cheezy/page-object/master/ChangeLog).
