@@ -1,1 +1,1 @@
-Simple DSL
+The `PageObject` module adds several methods to your page object.  
