@@ -6,7 +6,7 @@ For the impatient you can read [[Get me started right now!]]
 
 Here are a few of the features on this gem:
 
-* A simple DSL you can use to define the content on your page
+* A [[Simple DSL]] you can use to define the content on your page
 * Support for both watir-webdriver and selenium-webdriver
 * Clean way of interacting with page elements
 * An easy way of creating and using page objects
