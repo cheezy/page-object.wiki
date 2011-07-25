@@ -6,4 +6,16 @@ The call to `text_field` like this one
 
 will produce the following three methods
 
-    def first_name
+    first_name             # return the value in the text field
+    first_name=            # set the value in the text field
+    first_name_text_field  # return the text field element
+
+There is one special purpose generator method that does not follow this pattern.  When you call the `page_url` method
+
+    page_url 'http://www.google.com'
+
+it will produce a method named `goto`
+
+    goto  # navigate to the url that was specified in the page_url
+
+To see all of the methods available and what methods they will generate you can read the documentation for the `Accessors` module [here](http://rubydoc.info/github/cheezy/page-object/master/PageObject/Accessors).
