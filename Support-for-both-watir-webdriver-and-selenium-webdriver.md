@@ -1,0 +1,1 @@
+The `page-object` gem can use either [watir-webdriver](https://rubygems.org/gems/watir-webdriver) or [selenium-webdriver](https://rubygems.org/gems/selenium-webdriver) as the underlying gem to drive the browser.  
