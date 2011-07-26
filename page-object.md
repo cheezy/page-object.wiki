@@ -8,7 +8,7 @@ Here are a few of the features on this gem:
 
 * A [[Simple DSL]] you can use to define and interact with the content on your page
 * [[Support for both watir-webdriver and selenium-webdriver]]
-* An easy way of creating and using page objects
+* An easy way of creating and using page objects in your cucumber steps or in rspec
 * Robust way of dealing with ajax calls
 * A clean way of handling javascript popups
 
