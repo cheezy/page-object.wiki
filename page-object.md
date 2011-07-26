@@ -10,7 +10,7 @@ Here are a few of the features on this gem:
 * [[Support for both watir-webdriver and selenium-webdriver]]
 * An easy way of creating and using page objects in your cucumber steps or in rspec
 * Robust way of dealing with [[Ajax Calls]]
-* A clean way of handling javascript popups
+* A clean way of handling [[Javascript Popups]]
 
 ##Other documentation
 
