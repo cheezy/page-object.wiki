@@ -11,3 +11,29 @@ Let's take a look at how you would use these method in your cucumber scripts.
     Given /^I am on the registration page$/ do
       visit_page RegistrationPage
     end
+
+This call will cause the browser to open the page specified by the call to `page_url` in the class.
+
+    class RegistrationPage
+      include PageObject
+
+      page_url "http://mysite.com/registration"
+      ...
+    end
+
+If you wish to perform some activity on that page when you navigate to it you can pass a block to the method.
+
+    When /^I register on the registration page$/ do
+      visit_page RegistrationPage do |page|
+        page.register_user
+      end
+    end
+
+If you are already on a page and wish to interact with it you can use the `on_page` method.
+
+
+    Then /^I should be able to cancel my order$/ do
+      on_page CheckoutPage do |page|
+        page.cancel_order
+      end
+    end
