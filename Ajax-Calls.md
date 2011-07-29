@@ -27,7 +27,7 @@ On the `Element` class we have several methods to assist with waiting.
     def when_not_visible(timeout = 5)
     def wait_until(timeout = 5, message = nil, &block)
 
-The usage of the first three methods are fairly self explanatory.  They will simply wait until the element is present, visible, or not visible and then continue.  If the wait exceeds the `timeout` value then an error we occur.  Let's look at a simple example
+The usage of the first three methods are fairly self explanatory.  They will simply wait until the element is present, visible, or not visible and then continue.  If the wait exceeds the `timeout` value then an error occurs.  Let's look at a simple example
 
     @page.continue_link.when_visible do
       @page.continue
