@@ -18,7 +18,7 @@ This call demonstrates that we are passing a block to the `alert` method.  That 
     end
 
 ### Prompt
-Finally, `PageObject` has a `prompt` method that follows the same pattern.  The are two difference.  The first is that it accepts a parameter that is the value returned from the prompt.  The second is that it returns a `Hash` with two keys - `:message` contains the message from the confirm popup and `:default_value` contains the default value if one was provided.
+Finally, `PageObject` has a `prompt` method that follows the same pattern.  There are two difference.  The first is that it accepts a parameter that is the value returned from the prompt.  The second is that it returns a `Hash` with two keys - `:message` contains the message from the confirm popup and `:default_value` contains the default value if one was provided.
 
     confirm_result = @page.prompt("Cheese") do
       @page.what_do_you_like_button
