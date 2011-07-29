@@ -20,7 +20,7 @@ In the example above we are using the default `timeout` and `message`.  This cod
 In this example we are setting the `timeout` to 5 seconds and providing a custom `message`.
 
 ### Element level waiting
-At the element level we have several methods to assist with waiting.
+On the `Element` class we have several methods to assist with waiting.
 
     def when_present(timeout = 5)
     def when_visible(timeout = 5)
