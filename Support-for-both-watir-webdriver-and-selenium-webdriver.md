@@ -8,7 +8,7 @@ or
     browser = Selenium::Webdriver.for :firefox
     registration_page = RegistrationPage.new(browser)
 
-In order to make this work seamlessly we had to add capabilities found in one driver and not in the other.
+In order to make this work seamlessly the `page-object` gem had to add capabilities found in one driver and not in the other.
 
 ### Locating elements
 There were differences in the way Watir and Selenium would allow you to locate elements on a page.  We added functionality to `page-object` to eliminate those differences.  Here are a few notable ones.
