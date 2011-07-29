@@ -30,7 +30,7 @@ Now that we have a basic page object defined it is time to put it to use.  You c
 
 or
 
-    browser = Selenium::Webdriver.for :firefox
+    browser = Selenium::WebDriver.for :firefox
     registration_page = RegistrationPage.new(browser)
 
 Once created, you can interact with the page using the generated methods.
