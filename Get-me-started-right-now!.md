@@ -7,7 +7,7 @@ The first thing you must do is create your pages.  These are simple ruby classes
       include PageObject
     end
 
-By including the `PageObject` Module you have added a lot of power to your page.  Let's take a look at how we might use some of that right now.
+By including the `PageObject` Module you have added a lot of capabilities to your page.  Let's take a look at how we might use some of that right now.
 
 ### Describe your page
 After you create your class you need to describe the web page this class represents.  The `RegistrationPage` example might look like this:
