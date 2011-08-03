@@ -1,7 +1,7 @@
 So you want to use the page-object gem.  Here is what you need to do.
 
 ### Create your page
-The first thing you must do is create your pages.  These are simple ruby classes that include the `PageObject` Module.
+The first thing you must do is create your pages.  These are simple ruby classes that include the `PageObject` Module.  Do not create your own `initialize` method as one already exists and should not be overwritten.  If you do need to complete some page initialization then you could implement a `initialize_page` callback method which will be called after the page is created and all dynamic methods are added.
 
     class RegistrationPage
       include PageObject
