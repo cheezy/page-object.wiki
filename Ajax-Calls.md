@@ -29,7 +29,7 @@ On the `Element` class we have several methods to assist with waiting.
 
 The usage of the first three methods are fairly self explanatory.  They will simply wait until the element is present, visible, or not visible and then continue.  If the wait exceeds the `timeout` value then an error occurs.  Let's look at a simple example
 
-    @page.continue_link.when_visible do
+    @page.continue_element.when_visible do
       @page.continue
     end
 
