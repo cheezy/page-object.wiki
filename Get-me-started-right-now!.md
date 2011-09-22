@@ -20,7 +20,7 @@ After you create your class you need to describe the web page this class represe
       button(:register, :value => 'Register')
     end
 
-By calling these methods, the `PageObject` module will add several additional methods for you.  To learn about what methods are available and the generated methods please see [the PageObject::Accessors page](http://rubydoc.info/github/cheezy/page-object/master/PageObject/Accessors).
+By calling these methods, the `PageObject` module will add several additional methods for you.  To learn about what methods are available and the generated methods please see [the Accessors page](http://rubydoc.info/github/cheezy/page-object/master/PageObject/Accessors).
 
 ### Use your page
 Now that we have a basic page object defined it is time to put it to use.  You can use either watir-webdriver or selenium-webdriver as the driver gem.  Just pass them into the constructor.
