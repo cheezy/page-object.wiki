@@ -33,6 +33,10 @@ The usage of the first three methods are fairly self explanatory.  They will sim
       @page.continue
     end
 
+As of release 0.3.2 you can combine these calls without the block.
+
+    @page.continue_element.when_visible.continue
+
 In this code we are waiting until a link defined by a call to `link(:continue, :id => 'cont')` is visible and then we are clicking it.
 
 There are times when you want to wait for something other than the element being present or visible.  The last wait call `wait_until` is for you.  It will wait until the block returns true.
