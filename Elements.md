@@ -1,5 +1,26 @@
 Elements are the items that appear on the html page.  Using page-object you can find and interact with a large number of elements.  This page lists the elements, the generated methods, and info on what values you can use to find an element.
 
+### Checkbox
+You declare a Checkbox using the following method call:
+
+`checkbox(:your_name, :id => 'an_id')`
+
+Four methods are generated with this call.  They are:
+
+    check_your_name          # checks the Checkbox
+    uncheck_your_name        # unchecks the Checkbox
+    your_name_checked?       # returns if the Checkbox is checked
+    your_name_element        # returns the Checkbox element
+
+You can locate a Checkbox by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
 ### HiddenField
 You declare a HiddenField using the following method call:
 
