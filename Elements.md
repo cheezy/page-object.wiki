@@ -22,6 +22,27 @@ You can locate a HiddenField by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+### TextArea
+You declare a TextArea using the following method call:
+
+`text_area(:your_name, :id => 'an_id')`
+
+Three methods are generated with this call.  They are:
+
+    your_name          # returns the value in the TextArea
+    your_name=         # sets the value in the TextArea
+    your_name_element  # returns the TextArea element
+
+You can locate a TextArea by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :css => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :xpath => Watir and Selenium
+    
+***
 ### TextField
 You declare a TextField using the following method call:
 
