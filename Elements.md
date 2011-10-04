@@ -67,6 +67,27 @@ You can locate a Link by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+### RadioButton
+You declare a RadioButton using the following method call:
+
+`radio_button(:your_name, :id => 'an_id')`
+
+Four methods are generated with this call.  They are:
+
+    select_your_name          # selects the RadioButton
+    clear_your_name           # clears the RadioButton
+    your_name_selected?       # returns if the RadioButton is selected
+    your_name_element         # returns the RadioButton element
+
+You can locate a Checkbox by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
 ### SelectList (Dropdown)
 You declare a SelectList using the following method call:
 
