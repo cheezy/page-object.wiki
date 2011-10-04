@@ -1,0 +1,47 @@
+Elements are the items that appear on the html page.  Using page-object you can find and interact with a large number of elements.  This page lists the elements, the generated methods, and info on what values you can use to find an element.
+
+### HiddenField
+You declare a HiddenField using the following method call:
+
+`hidden_field(:your_name, :id => 'an_id')`
+
+Two methods are generated with this call.  They are:
+
+    your_name          # returns the value in the HiddenField
+    your_name_element  # returns the HiddenField element
+
+You can locate a HiddenField by provide one or more of the following values:
+
+
+* :class => Watir and Selenium
+* :css => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :text => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
+### TextField
+You declare a TextField using the following method call:
+
+`text_field(:your_name, :id => 'an_id')`
+
+Three methods are generated with this call.  They are:
+
+    your_name          # returns the value in the TextField
+    your_name=         # sets the value in the TextField
+    your_name_element  # returns the TextField element
+
+You can locate a TextField by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :css => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :text => Watir only
+* :value => Watir only
+* :xpath => Watir and Selenium
+
+***
