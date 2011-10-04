@@ -42,6 +42,26 @@ You can locate a Checkbox by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+### Div
+You declare a Div using the following method call:
+
+`div(:your_name, :id => 'an_id')`
+
+Four methods are generated with this call.  They are:
+
+    your_name             # returns the text within the Div
+    your_name_element     # returns the Div element
+
+You can locate a Div by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :text => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
 ### HiddenField
 You declare a HiddenField using the following method call:
 
@@ -128,6 +148,25 @@ You can locate a SelectList by provide one or more of the following values:
 * :name => Watir and Selenium
 * :text => Watir only
 * :value => Watir only
+* :xpath => Watir and Selenium
+
+***
+### Span
+You declare a Span using the following method call:
+
+`span(:your_name, :id => 'an_id')`
+
+Four methods are generated with this call.  They are:
+
+    your_name             # returns the text within the Span
+    your_name_element     # returns the Span element
+
+You can locate a Span by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
 * :xpath => Watir and Selenium
 
 ***
