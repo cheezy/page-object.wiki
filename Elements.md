@@ -1,5 +1,26 @@
 Elements are the items that appear on the html page.  Using page-object you can find and interact with a large number of elements.  This page lists the elements, the generated methods, and info on what values you can use to find an element.
 
+### Button
+You declare a Button using the following method call:
+
+`button(:your_name, :id => 'an_id')`
+
+Four methods are generated with this call.  They are:
+
+    your_name             # clicks the Button
+    your_name_element     # returns the Button element
+
+You can locate a Button by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :text => Watir and Selenium
+* :value => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
 ### Checkbox
 You declare a Checkbox using the following method call:
 
