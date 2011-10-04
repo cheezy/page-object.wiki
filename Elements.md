@@ -66,3 +66,26 @@ You can locate a TextField by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+
+### SelectList (Dropdown)
+You declare a SelectList using the following method call:
+
+`select_list(:your_name, :id => 'an_id')`
+
+Three methods are generated with this call.  They are:
+
+    your_name          # returns the value selected in the SelectList
+    your_name=         # sets the selected value in the SelectList
+    your_name_element  # returns the SelectList element
+
+You can locate a SelectList by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :text => Watir only
+* :value => Watir only
+* :xpath => Watir and Selenium
+
+***
