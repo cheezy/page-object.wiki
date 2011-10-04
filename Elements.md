@@ -79,7 +79,7 @@ Four methods are generated with this call.  They are:
     your_name_selected?       # returns if the RadioButton is selected
     your_name_element         # returns the RadioButton element
 
-You can locate a Checkbox by provide one or more of the following values:
+You can locate a RadioButton by provide one or more of the following values:
 
 * :class => Watir and Selenium
 * :id => Watir and Selenium
