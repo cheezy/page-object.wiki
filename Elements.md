@@ -62,6 +62,23 @@ You can locate a Div by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+### Form
+You declare a Form using the following method call:
+
+`form(:your_name, :id => 'an_id')`
+
+One method is generated with this call.  It is:
+
+    your_name_element     # returns the Form element
+
+You can locate an Form by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
 ### HiddenField
 You declare a HiddenField using the following method call:
 
@@ -85,7 +102,7 @@ You can locate a HiddenField by provide one or more of the following values:
 
 ***
 ### Image
-You declare a Image using the following method call:
+You declare an Image using the following method call:
 
 `image(:your_name, :id => 'an_id')`
 
