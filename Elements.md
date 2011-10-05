@@ -143,6 +143,43 @@ You can locate a Link by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+### ListItem
+You declare a ListItem using the following method call:
+
+`list_item(:your_name, :id => 'an_id')`
+
+Two methods are generated with this call.  They are:
+
+    your_name             # returns the text contained in the ListItem
+    your_name_element     # returns the ListItem element
+
+You can locate a ListItem by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
+### OrderedList
+You declare an OrderedList using the following method call:
+
+`ordered_list(:your_name, :id => 'an_id')`
+
+One methods is generated with this call.  It is:
+
+    your_name_element     # returns the OrderedList element
+
+You can locate an OrderedList by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
 ### RadioButton
 You declare a RadioButton using the following method call:
 
@@ -287,3 +324,21 @@ You can locate a TextField by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+### UnorderedList
+You declare an UnorderedList using the following method call:
+
+`unordered_list(:your_name, :id => 'an_id')`
+
+One methods is generated with this call.  It is:
+
+    your_name_element     # returns the UnorderedList element
+
+You can locate an UnorderedList by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :xpath => Watir and Selenium
+
+
