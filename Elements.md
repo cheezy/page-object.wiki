@@ -79,6 +79,31 @@ You can locate an Form by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+### H1, H2, H3, H4, H5, H5
+You declare a Heading element using one of the following method calls:
+
+`h1(:your_name, :id => 'an_id')`
+`h2(:your_name, :id => 'an_id')`
+`h3(:your_name, :id => 'an_id')`
+`h4(:your_name, :id => 'an_id')`
+`h5(:your_name, :id => 'an_id')`
+`h6(:your_name, :id => 'an_id')`
+
+Two methods are generated with this call.  They are:
+
+    your_name             # returns the text within the heading tag
+    your_name_element     # returns the Heading element
+
+You can locate a Heading by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :text => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
 ### HiddenField
 You declare a HiddenField using the following method call:
 
@@ -90,7 +115,6 @@ Two methods are generated with this call.  They are:
     your_name_element  # returns the HiddenField element
 
 You can locate a HiddenField by provide one or more of the following values:
-
 
 * :class => Watir and Selenium
 * :css => Watir and Selenium
@@ -172,6 +196,26 @@ One methods is generated with this call.  It is:
     your_name_element     # returns the OrderedList element
 
 You can locate an OrderedList by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
+### Paragraph
+You declare a Paragraph using the following method call:
+
+`paragraph(:your_name, :id => 'an_id')`
+
+Two methods are generated with this call.  They are:
+
+    your_name          # returns the text in the Paragraph
+    your_name_element  # returns the Paragraph element
+
+You can locate a Paragraph by provide one or more of the following values:
+
 
 * :class => Watir and Selenium
 * :id => Watir and Selenium
