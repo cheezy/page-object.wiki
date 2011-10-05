@@ -5,7 +5,7 @@ You declare a Button using the following method call:
 
 `button(:your_name, :id => 'an_id')`
 
-Four methods are generated with this call.  They are:
+Two methods are generated with this call.  They are:
 
     your_name             # clicks the Button
     your_name_element     # returns the Button element
@@ -47,7 +47,7 @@ You declare a Div using the following method call:
 
 `div(:your_name, :id => 'an_id')`
 
-Four methods are generated with this call.  They are:
+Two methods are generated with this call.  They are:
 
     your_name             # returns the text within the Div
     your_name_element     # returns the Div element
@@ -156,7 +156,7 @@ You declare a Span using the following method call:
 
 `span(:your_name, :id => 'an_id')`
 
-Four methods are generated with this call.  They are:
+Two methods are generated with this call.  They are:
 
     your_name             # returns the text within the Span
     your_name_element     # returns the Span element
@@ -169,6 +169,44 @@ You can locate a Span by provide one or more of the following values:
 * :name => Watir and Selenium
 * :xpath => Watir and Selenium
 
+***
+### Table
+You declare a Table using the following method call:
+
+`table(:your_name, :id => 'an_id')`
+
+One methods is generated with this call.  It is:
+
+    your_name_element     # returns the Table element
+
+You can locate a Table by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
+### TableCell
+You declare a TableCell using the following method call:
+
+`cell(:your_name, :id => 'an_id')`
+
+Two methods are generated with this call.  They are:
+
+    your_name          # returns the text in the TableCell
+    your_name_element  # returns the TableCell element
+
+You can locate a TableCell by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :text => Watir and Selenium
+* :xpath => Watir and Selenium
+    
 ***
 ### TextArea
 You declare a TextArea using the following method call:
