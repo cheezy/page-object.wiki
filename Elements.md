@@ -84,6 +84,24 @@ You can locate a HiddenField by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+### Image
+You declare a Image using the following method call:
+
+`image(:your_name, :id => 'an_id')`
+
+One method is generated with this call.  It is:
+
+    your_name_element     # returns the Image element
+
+You can locate an Image by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
 ### Link
 You declare a Link using the following method call:
 
