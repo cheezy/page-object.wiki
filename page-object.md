@@ -12,6 +12,7 @@ Here are a few of the features on this gem:
 * A Simple way of dealing with [[Frames and iFrames]]
 * Robust way of dealing with [[Ajax Calls]]
 * A clean way of handling [[Javascript Popups]]
+* Support for most html [[Elements]]
 
 ##Other documentation
 
