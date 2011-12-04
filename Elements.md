@@ -3,7 +3,7 @@ Elements are the items that appear on the html page.  Using page-object you can 
 ### Button
 You declare a Button using the following method call:
 
-`button(:your_name, :id => 'an_id')`
+    button(:your_name, :id => 'an_id')
 
 Two methods are generated with this call.  They are:
 
