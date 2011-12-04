@@ -84,12 +84,12 @@ You can locate an Form by provide one or more of the following values:
 ### H1, H2, H3, H4, H5, H5
 You declare a Heading element using one of the following method calls:
 
-`h1(:your_name, :id => 'an_id')`
-`h2(:your_name, :id => 'an_id')`
-`h3(:your_name, :id => 'an_id')`
-`h4(:your_name, :id => 'an_id')`
-`h5(:your_name, :id => 'an_id')`
-`h6(:your_name, :id => 'an_id')`
+`h1(:your_name, :id => 'an_id')
+h2(:your_name, :id => 'an_id')
+h3(:your_name, :id => 'an_id')
+h4(:your_name, :id => 'an_id')
+h5(:your_name, :id => 'an_id')
+h6(:your_name, :id => 'an_id')`
 
 Two methods are generated with this call.  They are:
 
