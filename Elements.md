@@ -12,10 +12,12 @@ Two methods are generated with this call.  They are:
 
 You can locate a Button by provide one or more of the following values:
 
+* :alt => Watir and Selenium (input type=image only)
 * :class => Watir and Selenium
 * :id => Watir and Selenium
 * :index => Watir and Selenium
 * :name => Watir and Selenium
+* :src => Watir and Selenium (input type=image only)
 * :text => Watir and Selenium
 * :value => Watir and Selenium
 * :xpath => Watir and Selenium
