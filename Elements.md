@@ -26,7 +26,7 @@ You can locate a Button by provide one or more of the following values:
 ### Checkbox
 You declare a Checkbox using the following method call:
 
-`checkbox(:your_name, :id => 'an_id')`
+    checkbox(:your_name, :id => 'an_id')
 
 Four methods are generated with this call.  They are:
 
@@ -47,7 +47,7 @@ You can locate a Checkbox by provide one or more of the following values:
 ### Div
 You declare a Div using the following method call:
 
-`div(:your_name, :id => 'an_id')`
+    div(:your_name, :id => 'an_id')
 
 Two methods are generated with this call.  They are:
 
@@ -67,7 +67,7 @@ You can locate a Div by provide one or more of the following values:
 ### Form
 You declare a Form using the following method call:
 
-`form(:your_name, :id => 'an_id')`
+    form(:your_name, :id => 'an_id')
 
 One method is generated with this call.  It is:
 
@@ -84,12 +84,12 @@ You can locate an Form by provide one or more of the following values:
 ### H1, H2, H3, H4, H5, H5
 You declare a Heading element using one of the following method calls:
 
-`h1(:your_name, :id => 'an_id')
-h2(:your_name, :id => 'an_id')
-h3(:your_name, :id => 'an_id')
-h4(:your_name, :id => 'an_id')
-h5(:your_name, :id => 'an_id')
-h6(:your_name, :id => 'an_id')`
+    h1(:your_name, :id => 'an_id')
+    h2(:your_name, :id => 'an_id')
+    h3(:your_name, :id => 'an_id')
+    h4(:your_name, :id => 'an_id')
+    h5(:your_name, :id => 'an_id')
+    h6(:your_name, :id => 'an_id')
 
 Two methods are generated with this call.  They are:
 
@@ -109,7 +109,7 @@ You can locate a Heading by provide one or more of the following values:
 ### HiddenField
 You declare a HiddenField using the following method call:
 
-`hidden_field(:your_name, :id => 'an_id')`
+    hidden_field(:your_name, :id => 'an_id')
 
 Two methods are generated with this call.  They are:
 
@@ -130,7 +130,7 @@ You can locate a HiddenField by provide one or more of the following values:
 ### Image
 You declare an Image using the following method call:
 
-`image(:your_name, :id => 'an_id')`
+    image(:your_name, :id => 'an_id')
 
 One method is generated with this call.  It is:
 
@@ -148,7 +148,7 @@ You can locate an Image by provide one or more of the following values:
 ### Link
 You declare a Link using the following method call:
 
-`link(:your_name, :id => 'an_id')`
+    link(:your_name, :id => 'an_id')
 
 Two methods are generated with this call.  They are:
 
@@ -172,7 +172,7 @@ You can locate a Link by provide one or more of the following values:
 ### ListItem
 You declare a ListItem using the following method call:
 
-`list_item(:your_name, :id => 'an_id')`
+    list_item(:your_name, :id => 'an_id')
 
 Two methods are generated with this call.  They are:
 
@@ -191,7 +191,7 @@ You can locate a ListItem by provide one or more of the following values:
 ### OrderedList
 You declare an OrderedList using the following method call:
 
-`ordered_list(:your_name, :id => 'an_id')`
+    ordered_list(:your_name, :id => 'an_id')
 
 One methods is generated with this call.  It is:
 
@@ -209,7 +209,7 @@ You can locate an OrderedList by provide one or more of the following values:
 ### Paragraph
 You declare a Paragraph using the following method call:
 
-`paragraph(:your_name, :id => 'an_id')`
+    paragraph(:your_name, :id => 'an_id')
 
 Two methods are generated with this call.  They are:
 
@@ -229,7 +229,7 @@ You can locate a Paragraph by provide one or more of the following values:
 ### RadioButton
 You declare a RadioButton using the following method call:
 
-`radio_button(:your_name, :id => 'an_id')`
+    radio_button(:your_name, :id => 'an_id')
 
 Four methods are generated with this call.  They are:
 
@@ -250,7 +250,7 @@ You can locate a RadioButton by provide one or more of the following values:
 ### SelectList (Dropdown)
 You declare a SelectList using the following method call:
 
-`select_list(:your_name, :id => 'an_id')`
+    select_list(:your_name, :id => 'an_id')
 
 Three methods are generated with this call.  They are:
 
@@ -272,7 +272,7 @@ You can locate a SelectList by provide one or more of the following values:
 ### Span
 You declare a Span using the following method call:
 
-`span(:your_name, :id => 'an_id')`
+    span(:your_name, :id => 'an_id')
 
 Two methods are generated with this call.  They are:
 
@@ -291,7 +291,7 @@ You can locate a Span by provide one or more of the following values:
 ### Table
 You declare a Table using the following method call:
 
-`table(:your_name, :id => 'an_id')`
+    table(:your_name, :id => 'an_id')
 
 One methods is generated with this call.  It is:
 
@@ -309,7 +309,7 @@ You can locate a Table by provide one or more of the following values:
 ### TableCell
 You declare a TableCell using the following method call:
 
-`cell(:your_name, :id => 'an_id')`
+    cell(:your_name, :id => 'an_id')
 
 Two methods are generated with this call.  They are:
 
@@ -329,7 +329,7 @@ You can locate a TableCell by provide one or more of the following values:
 ### TextArea
 You declare a TextArea using the following method call:
 
-`text_area(:your_name, :id => 'an_id')`
+    text_area(:your_name, :id => 'an_id')
 
 Three methods are generated with this call.  They are:
 
@@ -350,7 +350,7 @@ You can locate a TextArea by provide one or more of the following values:
 ### TextField
 You declare a TextField using the following method call:
 
-`text_field(:your_name, :id => 'an_id')`
+    text_field(:your_name, :id => 'an_id')
 
 Three methods are generated with this call.  They are:
 
@@ -373,7 +373,7 @@ You can locate a TextField by provide one or more of the following values:
 ### UnorderedList
 You declare an UnorderedList using the following method call:
 
-`unordered_list(:your_name, :id => 'an_id')`
+    unordered_list(:your_name, :id => 'an_id')
 
 One methods is generated with this call.  It is:
 
@@ -386,5 +386,3 @@ You can locate an UnorderedList by provide one or more of the following values:
 * :index => Watir and Selenium
 * :name => Watir and Selenium
 * :xpath => Watir and Selenium
-
-
