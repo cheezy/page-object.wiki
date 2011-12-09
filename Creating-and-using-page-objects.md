@@ -26,6 +26,7 @@ If you wish to perform some activity on that page when you navigate to it you ca
     When /^I register on the registration page$/ do
       visit_page RegistrationPage do |page|
         page.register_user
+        page.do_something_else
       end
     end
 
@@ -35,5 +36,13 @@ If you are already on a page and wish to interact with it you can use the `on_pa
     Then /^I should be able to cancel my order$/ do
       on_page CheckoutPage do |page|
         page.cancel_order
+        page.do_something_else
       end
+    end
+
+
+Both methods also support a shortened version to do only one item on the page.
+
+    Then /^I should be able to cancel my order$/ do
+      on_page(CheckoutPage).cancel_order
     end
