@@ -41,6 +41,7 @@ You can locate a Checkbox by provide one or more of the following values:
 * :id => Watir and Selenium
 * :index => Watir and Selenium
 * :name => Watir and Selenium
+* :value => Watir and Selenium
 * :xpath => Watir and Selenium
 
 ***
@@ -64,6 +65,26 @@ You can locate a Div by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+### FileField
+You declare a FileField using the following method call:
+
+    file_field(:your_name, :id => 'an_id')
+
+Two methods are generated with this call.  They are:
+
+    your_name=            # sets the value in the FileField
+    your_name_element     # returns the FileField element
+
+You can locate a FileField by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :title => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
 ### Form
 You declare a Form using the following method call:
 
@@ -75,6 +96,7 @@ One method is generated with this call.  It is:
 
 You can locate an Form by provide one or more of the following values:
 
+* :action => Watir and Selenium
 * :class => Watir and Selenium
 * :id => Watir and Selenium
 * :index => Watir and Selenium
@@ -124,6 +146,7 @@ You can locate a HiddenField by provide one or more of the following values:
 * :index => Watir and Selenium
 * :name => Watir and Selenium
 * :text => Watir and Selenium
+* :value => Watir and Selenium
 * :xpath => Watir and Selenium
 
 ***
@@ -138,10 +161,12 @@ One method is generated with this call.  It is:
 
 You can locate an Image by provide one or more of the following values:
 
+* :alt => Watir and Selenium
 * :class => Watir and Selenium
 * :id => Watir and Selenium
 * :index => Watir and Selenium
 * :name => Watir and Selenium
+* :src => Watir and Selenium
 * :xpath => Watir and Selenium
 
 ***
@@ -366,6 +391,7 @@ You can locate a TextField by provide one or more of the following values:
 * :index => Watir and Selenium
 * :name => Watir and Selenium
 * :text => Watir only
+* :title => Watir only
 * :value => Watir only
 * :xpath => Watir and Selenium
 
