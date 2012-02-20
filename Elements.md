@@ -23,6 +23,26 @@ You can locate a Button by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
+### Cell (td)
+You declare a Cell using the following method call:
+
+    cell(:your_name, :id => 'an_id')
+
+Two methods are generated with this call.  They are:
+
+    your_name             # returns the text within the Cell
+    your_name_element     # returns the Cell element
+
+You can locate a Cell by provide one or more of the following values:
+
+* :class => Watir and Selenium
+* :id => Watir and Selenium
+* :index => Watir and Selenium
+* :name => Watir and Selenium
+* :text => Watir and Selenium
+* :xpath => Watir and Selenium
+
+***
 ### Checkbox
 You declare a Checkbox using the following method call:
 
