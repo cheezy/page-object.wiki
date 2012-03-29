@@ -51,4 +51,6 @@ Both methods also support a shortened version to do only one item on the page.
     require 'page-object/page_factory'
     World(PageObject::PageFactory)
 
+You will also need to make available an '@browser' variable for the driver you wish to use.
+
 
