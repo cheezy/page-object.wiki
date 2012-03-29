@@ -40,9 +40,15 @@ If you are already on a page and wish to interact with it you can use the `on_pa
       end
     end
 
-
 Both methods also support a shortened version to do only one item on the page.
 
     Then /^I should be able to cancel my order$/ do
       on_page(CheckoutPage).cancel_order
     end
+
+**Note: You need some plumbing in your env.rb file under hooks to make these methods available to use**
+
+    require 'page-object/page_factory'
+    World(PageObject::PageFactory)
+
+
