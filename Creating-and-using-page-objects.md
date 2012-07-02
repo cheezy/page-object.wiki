@@ -46,6 +46,17 @@ Both methods also support a shortened version to do only one item on the page.
       on_page(CheckoutPage).cancel_order
     end
 
+If you wish to interact with the current page conditionally, you can use the 'if_page' method.
+
+    Then /^I should be able to view my cart$/ do
+      @current_page.check_nav_cart_exists
+      if_page CheckoutPage do |page|
+        #enters iff @current_page is of Page CheckoutPage
+        page.check_product_list_exists
+        page.do_something_else
+      end
+    end
+
 **Note: You need some plumbing in your env.rb file under hooks to make these methods available to use**
 
     require 'page-object/page_factory'
