@@ -299,10 +299,11 @@ You declare a SelectList using the following method call:
 
 Three methods are generated with this call.  They are:
 
-    your_name          # returns the value selected in the SelectList
-    your_name=         # sets the selected value in the SelectList
+    your_name          # returns the value* selected in the SelectList
+    your_name=         # sets the selected value* in the SelectList
     your_name_element  # returns the SelectList element
 
+* - as of version 0.6.3, these actually use the text of the option, not the value
 You can locate a SelectList by provide one or more of the following values:
 
 * :class => Watir and Selenium
