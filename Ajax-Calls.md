@@ -31,6 +31,6 @@ The usage of the first three methods are fairly self explanatory.  They will sim
 
     @page.foo_element.when_visible.foo
 
-In this code we are waiting until a link defined by a call to `link(:continue, :id => 'cont')` is visible and then we are clicking it.
+In this code we are waiting until a link defined by a call to `link(:foo, :id => 'cont')` is visible and then we are clicking it.
 
 There are times when you want to wait for something other than the element being present or visible.  The last wait call `wait_until` is for you.  It will wait until the block returns true.
