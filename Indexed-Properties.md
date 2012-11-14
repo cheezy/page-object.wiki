@@ -10,7 +10,7 @@ You declare an indexed property using the following method call:
 
 ```ruby
 indexed_property(:name_of_property, [
-  [:element_method, :name_of_element, :id => 'an_indexed[%s].id'],
+  [:element_method, :name_of_element, {:id => 'an_indexed[%s].id'}],
     ... repeated as many times as you want ...
 ])
 ```
@@ -54,9 +54,9 @@ class ShoppingCartPage
   include PageObject
 
   indexed_property(:cart_contents, [
-    [:span, :title, :id => 'cart[%s].title'],
-    [:text_field, :quantity, :id => 'cart[%s].quantity'],
-    [:button, :delete, :id => 'cart[%s].delete']
+    [:span, :title, {:id => 'cart[%s].title'}],
+    [:text_field, :quantity, {:id => 'cart[%s].quantity'}],
+    [:button, :delete, {:id => 'cart[%s].delete'}]
   ])
 end
 ```
