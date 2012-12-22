@@ -238,8 +238,9 @@ You declare an OrderedList using the following method call:
 
     ordered_list(:your_name, :id => 'an_id')
 
-One methods is generated with this call.  It is:
+Two methods are generated with this call.  They are:
 
+    your_name             # returns the text contained in the OrderedList
     your_name_element     # returns the OrderedList element
 
 You can locate an OrderedList by provide one or more of the following values:
@@ -340,8 +341,9 @@ You declare a Table using the following method call:
 
     table(:your_name, :id => 'an_id')
 
-One methods is generated with this call.  It is:
+Two methods are generated with this call.  They are:
 
+    your_name             # returns the text contained within the Table
     your_name_element     # returns the Table element
 
 You can locate a Table by provide one or more of the following values:
@@ -423,8 +425,9 @@ You declare an UnorderedList using the following method call:
 
     unordered_list(:your_name, :id => 'an_id')
 
-One methods is generated with this call.  It is:
+Two methods are generated with this call.  They are:
 
+    your_name             # returns the text contained within the UnorderedList
     your_name_element     # returns the UnorderedList element
 
 You can locate an UnorderedList by provide one or more of the following values:
