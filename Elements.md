@@ -303,6 +303,7 @@ Three methods are generated with this call.  They are:
     your_name          # returns the value* selected in the SelectList
     your_name=         # sets the selected value* in the SelectList
     your_name_element  # returns the SelectList element
+    your_name_options  # returns an array of available values to pick from in the SelectList 
 
 - as of version 0.6.3, these actually use the text of the option, not the value<br><br>
 
