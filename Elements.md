@@ -298,7 +298,7 @@ You declare a SelectList using the following method call:
 
     select_list(:your_name, :id => 'an_id')
 
-Three methods are generated with this call.  They are:
+Four methods are generated with this call.  They are:
 
     your_name          # returns the value* selected in the SelectList
     your_name=         # sets the selected value* in the SelectList
