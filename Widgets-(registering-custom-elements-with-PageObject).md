@@ -5,7 +5,7 @@ For example, a Gxt table consists of multiple div elements, and each row is itse
 ```ruby
 class GxtTable < PageObject::Elements::Table
 
-  @protected
+  protected
   def child_xpath
     ".//descendant::tr"
   end
