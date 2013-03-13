@@ -9,6 +9,7 @@ will produce the following three methods
     first_name             # return the value in the text field
     first_name=            # set the value in the text field
     first_name_element     # return the text field element
+    first_name?            # checks the existence of the element
 
 There is one special purpose generator method that does not follow this pattern.  When you call the `page_url` method
 
