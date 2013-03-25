@@ -4,7 +4,7 @@ The call to `text_field` like this one
 
     text_field(:first_name, :id => 'fname')
 
-will produce the following three methods
+will produce the following four methods
 
     first_name             # return the value in the text field
     first_name=            # set the value in the text field
