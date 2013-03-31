@@ -4,15 +4,15 @@ Alister Scott [blogged](http://watirmelon.com/2011/06/07/removing-local-page-ref
 A module named `PageFactory` provides this ability.  This module has two methods.
 
 ```ruby
-  def visit_page(page_class, &block)
-  def on_page(page_class, visit=false, &block)
+  def visit(page_class, params={:using_params => {}}, &block)
+  def on(page_class, params={:using_params => {}}, visit=false, &block)
 ```
 
 Let's take a look at how you would use these method in your cucumber scripts.
 
 ```ruby
     Given /^I am on the registration page$/ do
-      visit_page RegistrationPage
+      visit RegistrationPage
     end
 ```
 
@@ -31,7 +31,7 @@ If you wish to perform some activity on that page when you navigate to it you ca
 
 ```ruby
     When /^I register on the registration page$/ do
-      visit_page RegistrationPage do |page|
+      visit RegistrationPage do |page|
         page.register_user
         page.do_something_else
       end
@@ -43,7 +43,7 @@ If you are already on a page and wish to interact with it you can use the `on_pa
 
 ```ruby
     Then /^I should be able to cancel my order$/ do
-      on_page CheckoutPage do |page|
+      on CheckoutPage do |page|
         page.cancel_order
         page.do_something_else
       end
@@ -54,7 +54,7 @@ Both methods also support a shortened version to do only one item on the page.
 
 ```ruby
     Then /^I should be able to cancel my order$/ do
-      on_page(CheckoutPage).cancel_order
+      on(CheckoutPage).cancel_order
     end
 ```
 
