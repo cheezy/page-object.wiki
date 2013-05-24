@@ -8,7 +8,6 @@
     browser = Selenium::Webdriver.for :firefox
     registration_page = RegistrationPage.new(browser)
 
-In order to make this work seamlessly the `page-object` gem had to add capabilities found in one driver and not in the other.
 `page-object` gem实现了两个类库的兼容，以便其能无缝切换。
 
 ### 定位元素
