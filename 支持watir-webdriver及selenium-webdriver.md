@@ -1,4 +1,4 @@
-`page-object` gem可以使用[watir-webdriver](https://rubygems.org/gems/watir-webdriver) 或 [selenium-webdriver](https://rubygems.org/gems/selenium-webdriver)来操作浏览器。你可以在`PageObject`的构造函数来配置具体使用哪一个。
+`page-object` gem可以通过[watir-webdriver](https://rubygems.org/gems/watir-webdriver) 或 [selenium-webdriver](https://rubygems.org/gems/selenium-webdriver)来操作浏览器。你可以在`PageObject`的构造函数来配置具体使用哪一个。
 
     browser = Watir::Browser.new :firefox
     registration_page = RegistrationPage.new(browser)
