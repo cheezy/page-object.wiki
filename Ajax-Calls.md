@@ -30,6 +30,7 @@ On the `Element` class we have several methods to assist with waiting.
 
 ```ruby
   def when_present(timeout = 5)
+  def when_not_present(timeout = 5)
   def when_visible(timeout = 5)
   def when_not_visible(timeout = 5)
   def wait_until(timeout = 5, message = nil, &block)
