@@ -18,4 +18,4 @@ I could also find the same thing by declaration:
     end
 ```
 
-The generated `error_messages` method will find the text within the `unordered_list` that is withing the `div`.
+The generated `error_messages` method will find the text within the `unordered_list` that is within the `div`.
