@@ -10,6 +10,8 @@ The `page-object` gem provides a way to declare items are within frames or ifram
 
 As you see in this example, we are declaring that the text field resides within a frame with an id of 'left-frame'.  You can identify frames or iframes by `:id`, `:name`, or `:index`.  Also note that a `frame` variable is passed into the block and that it is added as an additional identifier in the call to `text_field`.
 
+If you have an iframe you simply use the `in_iframe` call instead of the `in_frame` call.
+
 Let's take another look at how the code would look if we have nested frames.  We'll take the same example from above except we assume there is another nested frame.
 
     class RegistrationPage
