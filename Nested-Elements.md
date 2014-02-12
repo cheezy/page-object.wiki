@@ -1,4 +1,4 @@
-It is possible to find elements nested within other elements.  All elements have a complete set of *_element methods which look for the named element within its’ own context.  For example, if I want to find an `unordered_list` nested within a `div` I can do the following:
+It is possible to find elements nested within other elements.  All elements have a complete set of xx_element methods which look for the named element within its own context.  For example, if I want to find an `unordered_list` nested within a `div` I can do the following:
 
 ```ruby
     div(:errors, :id => 'error_explanation')
