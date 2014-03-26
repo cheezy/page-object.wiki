@@ -123,7 +123,7 @@ You can locate an Form by provide one or more of the following values:
 * :xpath => Watir and Selenium
 
 ***
-### H1, H2, H3, H4, H5, H5
+### H1, H2, H3, H4, H5, H6
 You declare a Heading element using one of the following method calls:
 
     h1(:your_name, :id => 'an_id')
