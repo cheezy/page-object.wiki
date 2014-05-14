@@ -15,7 +15,7 @@ end
 Then register the class with the PageObject gem. The register_widget method accepts a tag which will be used as the accessor, the class which will be added to the Elements module, and a html element tag which will be used as the top-level html element of the widget, or the html element used in the watir or selenium search.
 
 ```ruby
-Widgets.register_widget :gxt_table, GxtTable, :div
+PageObject.register_widget :gxt_table, GxtTable, :div
 ```
 
 The GxtTable then behaves as if it were an html element for the purpose of page-object definitions.
