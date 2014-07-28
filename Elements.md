@@ -355,6 +355,18 @@ You can locate a Table by provide one or more of the following values:
 * :name => Watir and Selenium
 * :xpath => Watir and Selenium
 
+A table can be navigated by searching for text in a cell. This is done as an index:
+
+    table_element['text to find']
+
+This will find the first row that has a cell that contains that text. From a row, a specific cell can be obtained by using a header name as an index:
+
+    table_element['text to find']['header name']
+
+Both rows and cells can be located by a specific numeric index: `table_element[0][1]`
+
+Table element and row elements are enumerable, allowing for the use of select, collect, find, and many other ways of finding and manipulating the data in a table.
+
 ***
 ### TableCell
 You declare a TableCell using the following method call:
