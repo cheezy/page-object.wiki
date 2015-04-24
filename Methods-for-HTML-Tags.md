@@ -1,6 +1,6 @@
 Method | HTML Tags
  ---  | ---
-**text_field** | textarea, `<input type="text">`, `<input type="password">`
+**text_field** | `<input type="text">`, `<input type="password">`
 **check_box** | `<input type="checkbox">`
 **button** | button, `<input type="button">`, `<input type="image">`, `<input type="reset">`, `<input type="submit">`
 **radio_button** | `<input type="radio">`
