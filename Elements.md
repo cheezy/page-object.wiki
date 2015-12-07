@@ -430,6 +430,7 @@ You can locate a TextField by provide one or more of the following values:
 * :text => Watir only
 * :title => Watir only
 * :value => Watir only
+* :label => Watir only
 * :xpath => Watir and Selenium
 
 ***
