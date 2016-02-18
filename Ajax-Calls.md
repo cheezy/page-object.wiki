@@ -39,7 +39,7 @@ On the `Element` class we have several methods to assist with waiting.
 The usage of the first three methods are fairly self explanatory.  They will simply wait until the element is present, visible, or not visible and then return the element.  If the wait exceeds the `timeout` value then an error occurs.  Let's look at a simple example
 
 ```ruby
-  @page.foo_element.when_visible.foo
+  @page.foo_element.when_visible.click
 ```
 
 In this code we are waiting until a link defined by a call to `link(:foo, :id => 'cont')` is visible and then we are clicking it.
