@@ -95,7 +95,7 @@ Two methods are generated with this call.  They are:
     your_name=            # sets the value in the FileField
     your_name_element     # returns the FileField element
 
-You can locate a FileField by provide one or more of the following values:
+You can locate a FileField by providing one or more of the following values:
 
 * :class => Watir and Selenium
 * :id => Watir and Selenium
