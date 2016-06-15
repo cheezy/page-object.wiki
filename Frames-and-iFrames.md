@@ -17,9 +17,9 @@ Let's take another look at how the code would look if we have nested frames.  We
     class RegistrationPage
       include PageObject
 
-      in_frame(:id => 'left-frame') do |frame|
-        in_frame({:id => 'left-top-frame'}, frame) do |frame|
-          text_field(:address, :id => 'address_id', :frame => frame)
+      in_frame(:id => 'left-frame') do |outer_frame|
+        in_frame({:id => 'left-top-frame'}, outer_frame) do |inner_frame|
+          text_field(:address, :id => 'address_id', :frame => inner_frame)
         end
       end
     end
@@ -29,3 +29,19 @@ Notice that we had to pass the `frame` from the outer frame to the second call t
 After the declaration of the nested frames you can use the elements directly.  For example, to set the value in the `address` field you would have to do this:
 
     @page.address = 'Some Address'
+
+When describing nested frames in this manner, you have the ability to declare elements in each frame without affecting the scope of elements in other frames. This means that you can safely and concisely declare elements in any level of nested frames. Let's modify the previous example yet again -- this time, let's assume there is another text field in the top-level `outer_frame`:
+
+    class RegistrationPage
+      include PageObject
+
+      in_frame(:id => 'left-frame') do |outer_frame|
+        text_field(:username, :id => 'username_id', :frame => outer_frame)
+
+        in_frame({:id => 'left-top-frame'}, outer_frame) do |inner_frame|
+          text_field(:address, :id => 'address_id', :frame => inner_frame)
+        end
+      end
+    end
+
+This behaves as you would expect: the `RegistrationPage` should now be able to use the `@page.username` element that is in the `left-frame` in addition to the `@page.address` element located within the `left-top-frame`. This feature of the `in_frame` and `in_iframe` methods affords you the power to describe any arbitrary nested frame/iframe structure.
