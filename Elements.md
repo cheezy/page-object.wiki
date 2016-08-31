@@ -334,6 +334,7 @@ You can locate a Span by provide one or more of the following values:
 * :id => Watir and Selenium
 * :index => Watir and Selenium
 * :name => Watir and Selenium
+* :text => Watir and Selenium
 * :xpath => Watir and Selenium
 
 ***
