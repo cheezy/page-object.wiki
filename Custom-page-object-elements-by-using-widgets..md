@@ -17,7 +17,7 @@ Instead of redefining methods on the page, in order to interact with abstracted 
 Let's create new widget to handle new element pair, in particular radio_button have related label element that is defined using attribute `for=#radio_button_id_attribute`. Using the relations between radio_button and the label following widget was generated:
 
 ***Credit should go to @jkotests 
-```ruby
+```rb
 class HiddenRadioButton < PageObject::Elements::RadioButton
   def self.accessor_methods(accessor, name)
     accessor.send(:define_method, "#{name}_selected?") do
@@ -45,7 +45,7 @@ PageObject.register_widget :hidden_radio_button, HiddenRadioButton, :radio
 ```
 Now if you have styled radio_button all you need to change on you page class is change accessor. 
 
-```ruby
+```rb
 module Pages
   class MyNewPage
     hidden_radio_button(:forward, label: 'forwarding')
