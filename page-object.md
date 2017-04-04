@@ -2,7 +2,7 @@ page-object is a simple gem that assists in creating flexible page objects for t
 
 For the impatient you can read [[Get me started right now!]]
 
-##Features
+## Features
 
 Here are a few of the features on this gem:
 
@@ -14,7 +14,7 @@ Here are a few of the features on this gem:
 * A clean way of handling [[Javascript Popups]]
 * Support for most html [[Elements]]
 
-##Other documentation
+## Other documentation
 
 You can read the RDoc documentation [here](http://rubydoc.info/github/cheezy/page-object/master/frames).
 
