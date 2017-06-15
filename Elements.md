@@ -10,7 +10,7 @@ Two methods are generated with this call.  They are:
     your_name             # clicks the Button
     your_name_element     # returns the Button element
 
-You can locate a Button by provide one or more of the following values:
+You can locate a Button by providing one or more of the following values:
 
 * :alt => Watir and Selenium (input type=image only)
 * :class => Watir and Selenium
