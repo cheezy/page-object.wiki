@@ -209,6 +209,7 @@ You can locate a Link by provide one or more of the following values:
 * :index => Watir and Selenium
 * :link => Watir and Selenium
 * :link_text => Watir and Selenium
+* :visible_text => Watir
 * :name => Watir and Selenium
 * :text => Watir and Selenium
 * :xpath => Watir and Selenium
