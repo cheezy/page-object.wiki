@@ -43,7 +43,7 @@ class HiddenRadioButton < PageObject::Elements::RadioButton
 end
 PageObject.register_widget :hidden_radio_button, HiddenRadioButton, :radio
 ```
-Now if you have styled radio_button all you need to change on you page class is change accessor. 
+Now if you have styled radio_button all you need to change on your page class is change accessor. 
 
 ```rb
 module Pages
